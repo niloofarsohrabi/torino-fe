@@ -1,15 +1,12 @@
 import localFont from "next/font/local";
+import Header from "@/components/layout/Header";
 import "./globals.css";
 
-const geistSans = localFont({
-  src: "./fonts/GeistVF.woff",
-  variable: "--font-geist-sans",
+const vazirmatn = localFont({
+  src: "./fonts/Vazirmatn.woff2",
+  variable: "--font-vazirmatn",
   weight: "100 900",
-});
-const geistMono = localFont({
-  src: "./fonts/GeistMonoVF.woff",
-  variable: "--font-geist-mono",
-  weight: "100 900",
+  display: "swap",
 });
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -17,9 +14,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="fa"
       dir="rtl"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${vazirmatn.variable} h-full antialiased`}
     >
-      <body>{children}</body>
+      <body>
+        <Header />
+        {children}
+      </body>
     </html>
   );
 }
