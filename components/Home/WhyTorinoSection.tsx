@@ -4,10 +4,10 @@ import Image from "next/image";
 import { useState } from "react";
 
 const images = [
-  "/why-torino/scene-1.webp",
-  "/why-torino/scene-2.png",
-  "/why-torino/scene-3.webp",
-  "/why-torino/scene-4.webp",
+  "/why-torino/scenes/scene-1.webp",
+  "/why-torino/scenes/scene-2.png",
+  "/why-torino/scenes/scene-3.webp",
+  "/why-torino/scenes/scene-4.webp",
 ];
 
 export default function WhyTorinoSection() {
@@ -23,7 +23,7 @@ export default function WhyTorinoSection() {
           <h2 className="flex items-center gap-2 text-2xl leading-none font-extrabold md:gap-4 md:text-[40px]">
             <span className="relative flex h-[38px] w-[34px] shrink-0 items-center justify-center md:h-[68px] md:w-[59px]">
               <Image
-                src="/why-torino/question.svg"
+                src="/why-torino/icons/question.svg"
                 alt=""
                 fill
                 className="object-fill"
@@ -88,7 +88,7 @@ export default function WhyTorinoSection() {
               className="disabled:opacity-50 cursor-pointer"
             >
               <Image
-                src="/why-torino/left.svg"
+                src="/why-torino/icons/left.svg"
                 alt=""
                 width={36}
                 height={36}
@@ -107,7 +107,7 @@ export default function WhyTorinoSection() {
               className="disabled:opacity-50 cursor-pointer"
             >
               <Image
-                src="/why-torino/right.svg"
+                src="/why-torino/icons/right.svg"
                 alt=""
                 width={36}
                 height={36}

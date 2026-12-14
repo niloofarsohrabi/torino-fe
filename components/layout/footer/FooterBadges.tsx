@@ -12,7 +12,7 @@ const FooterBadges = () => {
           {badges.map((badge) => (
             <Image
               key={badge.file}
-              src={`/footer/${badge.file}`}
+              src={`/footer/badges/${badge.file}`}
               alt={badge.alt}
               width={78}
               height={74}
@@ -23,7 +23,7 @@ const FooterBadges = () => {
         <div className="flex flex-col items-end">
           <div className="flex h-[30px] w-[100px] items-center justify-center overflow-hidden md:h-[44px] md:w-[146px]">
             <Image
-              src="/header/logo.png"
+              src="/brand/logo.png"
               alt="تورینو"
               width={203}
               height={200}

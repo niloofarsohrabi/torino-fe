@@ -23,17 +23,17 @@ export default function Header() {
     <header className="bg-white text-[#282828] md:shadow-[0_1px_4px_#00000029]">
       <div className="flex h-[65px] items-center justify-between px-[31px] md:hidden">
         <button type="button" aria-label={menuOpen ? "بستن منو" : "باز کردن منو"} aria-expanded={menuOpen} aria-controls="mobile-menu" onClick={() => setMenuOpen((open) => !open)} className="flex items-center justify-center">
-          <Image src="/header/menu.svg" alt="" width={23} height={19} />
+          <Image src="/header/icons/menu.svg" alt="" width={23} height={19} />
         </button>
         <button type="button" aria-label="ورود یا ثبت نام" className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#28a745]">
-          <Image src="/header/login.svg" alt="" width={24} height={24} />
+          <Image src="/header/icons/login.svg" alt="" width={24} height={24} />
         </button>
       </div>
       <div className="mx-auto hidden h-[74px] max-w-[1188px] items-center justify-between px-4 md:flex xl:px-0">
         <div className="flex items-center gap-[84px]">
           <div dir="ltr" className="flex h-[44px] w-[146px] overflow-hidden">
             <Image
-              src="/header/logo.png"
+              src="/brand/logo.png"
               alt="تورینو"
               width={203}
               height={200}
@@ -61,7 +61,7 @@ export default function Header() {
           type="button"
           className="flex items-center justify-center gap-1 rounded-lg border-2 border-[#28a745] px-2 py-2 text-lg text-[#28a745]"
         >
-          <Image src="/header/profile.svg" alt="" width={24} height={24} />
+          <Image src="/header/icons/profile.svg" alt="" width={24} height={24} />
           <span className="text-sm">ورود | ثبت نام</span>
         </button>
       </div>
