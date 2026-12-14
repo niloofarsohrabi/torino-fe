@@ -1,11 +1,11 @@
 import Image from "next/image";
-import { benefits } from "./footer-data";
+import { benefits } from "./benefits-data";
 
-export default function FooterBenefits() {
+export default function Benefits() {
   return (
     <section
       aria-label="مزایای تورینو"
-      className="space-y-10 border-y border-[#00000033] py-10 md:hidden lg:flex lg:justify-between lg:space-y-0 lg:border-0 lg:pb-[25px] lg:pt-[22px]"
+      className="mx-auto max-w-[1188px] px-[31px] text-[#282828] md:px-0 space-y-10 py-10 md:hidden lg:flex lg:justify-between lg:space-y-0 lg:pb-[25px] lg:pt-[22px]"
     >
       {benefits.map((benefit) => (
         <div
