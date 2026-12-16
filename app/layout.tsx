@@ -1,4 +1,5 @@
 import localFont from "next/font/local";
+import clsx from "clsx";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer/Footer";
 import "./globals.css";
@@ -15,7 +16,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="fa"
       dir="rtl"
-      className={`${vazirmatn.variable} h-full antialiased`}
+      className={clsx(vazirmatn.variable, "h-full antialiased")}
     >
       <body>
         <Header />

@@ -1,3 +1,4 @@
+import clsx from "clsx";
 import { navigation } from "./navigation";
 
 type MobileMenuProps = {
@@ -21,22 +22,33 @@ export default function MobileMenu({
         tabIndex={open ? 0 : -1}
         aria-hidden={!open}
         onClick={onClose}
-        className={`fixed inset-0 z-40 bg-black/50 transition-opacity duration-300 motion-reduce:transition-none md:hidden ${open ? "opacity-100" : "pointer-events-none opacity-0"}`}
+        className={clsx(
+          "fixed inset-0 z-40 bg-black/50 transition-opacity duration-300 motion-reduce:transition-none md:hidden",
+          open ? "opacity-100" : "pointer-events-none opacity-0",
+        )}
       />
       <nav
         id="mobile-menu"
         aria-label="منوی موبایل"
         inert={!open}
-        className={`fixed inset-y-0 right-0 z-50 w-[209px] rounded-l-xl bg-white px-3 py-8 transition-transform duration-300 ease-out motion-reduce:transition-none md:hidden ${open ? "translate-x-0" : "translate-x-full"}`}
+        className={clsx(
+          "fixed inset-y-0 right-0 z-50 w-52.25 rounded-l-xl bg-white px-3 py-8 transition-transform duration-300 ease-out motion-reduce:transition-none md:hidden",
+          open ? "translate-x-0" : "translate-x-full",
+        )}
       >
-        <ul className="flex flex-col items-start gap-[22px]">
+        <ul className="flex flex-col items-start gap-5.5">
           {navigation.map((item) => (
             <li key={item.label}>
               <button
                 type="button"
                 onClick={() => onSelect(item.label)}
                 aria-pressed={activeItem === item.label}
-                className={`flex cursor-pointer items-center gap-2 text-base transition-colors hover:text-[#28a745] ${activeItem === item.label ? "text-[#28a745]" : "text-[#282828]"}`}
+                className={clsx(
+                  "flex cursor-pointer items-center gap-2 text-base transition-colors hover:text-[#28a745]",
+                  activeItem === item.label
+                    ? "text-[#28a745]"
+                    : "text-[#282828]",
+                )}
               >
                 <span
                   aria-hidden="true"

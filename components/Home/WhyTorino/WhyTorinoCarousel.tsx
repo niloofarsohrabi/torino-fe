@@ -1,5 +1,7 @@
 "use client";
 
+import clsx from "clsx";
+
 import { useState } from "react";
 import Image from "next/image";
 import { images } from "./carousel-data";
@@ -8,15 +10,26 @@ export default function WhyTorinoCarousel() {
   const [current, setCurrent] = useState(0);
 
   return (
-    <div dir="ltr" className="mx-auto w-full max-w-[334px] md:mx-0 md:max-w-[546px]">
-      <div className="grid aspect-[334/284] w-full items-center md:aspect-[546/479]">
+    <div
+      dir="ltr"
+      className={clsx("mx-auto w-full max-w-83.5", "md:mx-0 md:max-w-136.5")}
+    >
+      <div
+        className={clsx(
+          "grid aspect-334/284 w-full items-center",
+          "md:aspect-546/479",
+        )}
+      >
         {images.map((image, imageIndex) => {
           const layer = (imageIndex - current + images.length) % images.length;
           return (
             <div
               key={image.src}
               style={{ zIndex: images.length - layer }}
-              className={`col-start-1 row-start-1 overflow-hidden rounded-[35px] transition-[margin,width,height] duration-500 ease-in-out motion-reduce:transition-none ${images[layer].position}`}
+              className={clsx(
+                "col-start-1 row-start-1 overflow-hidden rounded-[35px] transition-[margin,width,height] duration-500 ease-in-out motion-reduce:transition-none",
+                images[layer].position,
+              )}
             >
               <Image
                 src={image.src}
@@ -30,7 +43,12 @@ export default function WhyTorinoCarousel() {
           );
         })}
       </div>
-      <div className="mt-10 flex items-center justify-center gap-6 text-xl md:mt-10 md:gap-10 md:text-xl">
+      <div
+        className={clsx(
+          "mt-10 flex items-center justify-center gap-6 text-xl",
+          "md:mt-10 md:gap-10 md:text-xl",
+        )}
+      >
         <button
           type="button"
           aria-label="تصویر قبلی"
@@ -43,7 +61,7 @@ export default function WhyTorinoCarousel() {
             alt=""
             width={36}
             height={36}
-            className="h-6 w-6 md:h-9 md:w-9"
+            className={clsx("h-6 w-6", "md:h-9 md:w-9")}
           />
         </button>
         <span aria-live="polite">
@@ -64,7 +82,7 @@ export default function WhyTorinoCarousel() {
             alt=""
             width={36}
             height={36}
-            className="h-6 w-6 md:h-9 md:w-9"
+            className={clsx("h-6 w-6", "md:h-9 md:w-9")}
           />
         </button>
       </div>
